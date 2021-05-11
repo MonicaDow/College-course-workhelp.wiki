@@ -15,6 +15,9 @@ Diversity
 Anyone with an interest in the topic assigned is welcome to browse the literature and explore different options to come up with a unique and compelling article. Those that have to do the proposal and cover the necessary requirements are welcomed in, and qualified personnel put in.
 
 **Useful Resources**
+
 [Getting the Best Help for Your Contract Law Assignment](https://jackabramse.themedia.jp/posts/13948460)
+
 [Guideline on How to Present PowerPoint Presentation](http://www.gothicpast.com/myomeka/posters/show/28454)
+
 [Help on Powerpoint Presentation](http://perchcemthoback.yooco.de/events/event.536138-help_on_powerpoint_presentation.html)
